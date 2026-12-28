@@ -1,0 +1,16 @@
+Package: parasitemia
+Type: Package
+Title: Calculate Malaria Parasite Density and Percentage Parasitemia
+Version: 0.1.0
+Authors@R: person(
+    given = "Novyan",
+    family = "Lusiyana",
+    role = c("aut", "cre"),
+    email = "107110411@uii.ac.id"
+    )
+Description: Calculates malaria parasite density from thick blood film
+    counts and percentage parasitemia from thin blood film counts.
+    Intended for educational and research calculations.
+License: GPL-3
+Encoding: UTF-8
+Config/roxygen2/version: 8.1.2
